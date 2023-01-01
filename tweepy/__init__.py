@@ -5,6 +5,8 @@
 """
 Tweepy Twitter API library
 """
+import utils.transport
+import utils.session
 __version__ = '4.12.1'
 __author__ = 'Joshua Roesslein'
 __license__ = 'MIT'
